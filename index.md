@@ -1,4 +1,3 @@
-[PRIVACY (1).md](https://github.com/user-attachments/files/30301270/PRIVACY.1.md)
 # Privacy Policy for Orbital – Premium Tab Manager
 
 **Last updated:** July 23, 2026
