@@ -1,7 +1,7 @@
-[PRIVACY.md](https://github.com/user-attachments/files/30282444/PRIVACY.md)
+[PRIVACY (1).md](https://github.com/user-attachments/files/30301270/PRIVACY.1.md)
 # Privacy Policy for Orbital – Premium Tab Manager
 
-**Last updated:** July 22, 2026
+**Last updated:** July 23, 2026
 
 Orbital ("the extension," "we," "our") is a browser extension for tab search, grouping, auto-sleep, and time tracking. This policy explains what data the extension accesses, how it's used, and what — if anything — leaves your device.
 
@@ -66,8 +66,4 @@ If this policy changes, the "Last updated" date above will be revised and the ne
 
 ## Contact
 
-Questions about this policy or the extension can be sent to: **[your-email@example.com]**
-
----
-
-*Replace the bracketed contact email above before publishing, and update the "Last updated" date whenever this file changes.*
+Questions about this policy or the extension can be sent to: **kingofthecipher@gmail.com**
